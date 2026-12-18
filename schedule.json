@@ -1,21 +1,31 @@
 {
-  "week_start": "2026-10-19",
+  "week_start": "2026-12-21",
   "timezone": "America/Chicago",
   "airings": [
     {
       "title": "A Returner's Magic Should Be Special (Season 2)",
-      "airtime": "2026-10-21T12:15:00-05:00",
-      "source_url": "https://finalweapon.net/2026/10/14/a-returners-magic-should-be-special-season-2-release-dates-schedule-episodes-crunchyroll/"
+      "airtime": "2026-12-23T09:15:00-06:00",
+      "source_url": "https://animecorner.me/db/anime/a-returners-magic-should-be-special-season-2/schedule"
+    },
+    {
+      "title": "The Exiled Heavy Knight Knows How to Game the System",
+      "airtime": "2026-12-24T10:00:00-06:00",
+      "source_url": "https://animecorner.me/db/anime/the-exiled-heavy-knight-knows-how-to-game-the-system/schedule"
     },
     {
       "title": "Overgeared",
-      "airtime": "2026-10-23T09:30:00-05:00",
-      "source_url": "https://www.radiotimes.com/tv/fantasy/anime/overgeared-release-schedule/"
+      "airtime": "2026-12-24T07:30:00-06:00",
+      "source_url": "https://www.crunchyroll.com/news/seasonal-lineup/2026/9/15/fall-anime-2026-crunchyroll"
+    },
+    {
+      "title": "Tougen Anki (Season 1)",
+      "airtime": "2026-12-24T11:00:00-06:00",
+      "source_url": "https://animesuperhero.com/december-anime-streaming-highlights-crunchyroll-netflix-hulu-amazon-prime-and-more/"
     },
     {
       "title": "Black Clover (Season 2)",
-      "airtime": "2026-10-24T10:00:00-05:00",
-      "source_url": "https://www.finalweapon.net/2026/10/10/black-clover-season-2-release-dates-schedule-episodes-crunchyroll/"
+      "airtime": "2026-12-24T11:00:00-06:00",
+      "source_url": "https://animesuperhero.com/december-anime-streaming-highlights-crunchyroll-netflix-hulu-amazon-prime-and-more/"
     }
   ]
 }
